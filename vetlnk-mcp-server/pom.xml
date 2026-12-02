@@ -7,17 +7,21 @@
   <parent>
     <groupId>xyz.arrowstorm.vetlnk</groupId>
     <artifactId>vetlnk-parent</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0</version>
   </parent>
 
   <artifactId>vetlnk-mcp-server</artifactId>
   <name>vetlnk-mcp-server</name>
-  <description>Model Context Protocol server (stdio) exposing vetlnk link vetting as MCP tools.</description>
+  <description>Model Context Protocol server (stdio) exposing vetlnk link vetting and Gauntlet security scans as MCP tools.</description>
 
   <dependencies>
     <dependency>
       <groupId>xyz.arrowstorm.vetlnk</groupId>
       <artifactId>vetlnk-core</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>xyz.arrowstorm.vetlnk</groupId>
+      <artifactId>vetlnk-gauntlet</artifactId>
     </dependency>
     <!-- Official MCP Java SDK, with the Jackson 2 JSON binding to match vetlnk-core. -->
     <dependency>
