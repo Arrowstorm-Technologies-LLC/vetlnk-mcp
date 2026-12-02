@@ -1,0 +1,328 @@
+[
+  {
+    "name": "pe_disguised_as_pdf",
+    "path": "/invoice.pdf",
+    "head_headers": {
+      "content-type": "application/pdf"
+    },
+    "get_status": 206,
+    "get_headers": {
+      "content-type": "application/pdf"
+    },
+    "body_hex": "4d5a90000300000004000000ffff0000",
+    "result": {
+      "declared_filename": "invoice.pdf",
+      "declared_content_type": "application/pdf",
+      "content_length": 16,
+      "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "This is a Windows executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "real_pdf",
+    "path": "/report.pdf",
+    "head_headers": {
+      "content-type": "application/pdf"
+    },
+    "get_status": 206,
+    "get_headers": {
+      "content-type": "application/pdf"
+    },
+    "body_hex": "255044462d312e340a000000",
+    "result": {
+      "declared_filename": "report.pdf",
+      "declared_content_type": "application/pdf",
+      "content_length": 12,
+      "true_type": "PDF document",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "PDFs can embed scripts \u2014 treat unexpected ones with caution.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "html_page",
+    "path": "/",
+    "head_headers": {
+      "content-type": "text/html; charset=utf-8"
+    },
+    "get_status": 200,
+    "get_headers": {
+      "content-type": "text/html"
+    },
+    "body_hex": "3c68746d6c3e",
+    "result": null
+  },
+  {
+    "name": "plain_text_shebang_not_probed",
+    "path": "/install.sh",
+    "head_headers": {
+      "content-type": "text/plain"
+    },
+    "get_status": 200,
+    "get_headers": {
+      "content-type": "text/plain"
+    },
+    "body_hex": "23212f62696e2f73680a",
+    "result": null
+  },
+  {
+    "name": "unrecognized_binary",
+    "path": "/data.bin",
+    "head_headers": {
+      "content-type": "application/octet-stream"
+    },
+    "get_status": 206,
+    "get_headers": {
+      "content-type": "application/octet-stream"
+    },
+    "body_hex": "01020304010203040102030401020304010203040102030401020304010203040102030401020304",
+    "result": null
+  },
+  {
+    "name": "exe_named_exe",
+    "path": "/setup.exe",
+    "head_headers": {
+      "content-type": "application/octet-stream"
+    },
+    "get_status": 200,
+    "get_headers": {
+      "content-type": "application/octet-stream"
+    },
+    "body_hex": "4d5a0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "setup.exe",
+      "declared_content_type": "application/octet-stream",
+      "content_length": 64,
+      "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "This is a Windows executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "elf_named_jpg",
+    "path": "/cat.JPG",
+    "head_headers": {},
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "7f454c460000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "cat.JPG",
+      "declared_content_type": null,
+      "content_length": 24,
+      "true_type": "Linux ELF executable/library",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "This is a native Linux executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "zip_named_docx",
+    "path": "/letter.docx",
+    "head_headers": {
+      "content-type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "504b03040000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "letter.docx",
+      "declared_content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "content_length": 24,
+      "true_type": "ZIP archive (or Office/JAR/APK container)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "Archives can hide executables inside \u2014 inspect contents before extracting/running.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "png_named_zip",
+    "path": "/archive.zip",
+    "head_headers": {
+      "content-type": "application/zip"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "89504e470d0a1a0a0000000000000000",
+    "result": {
+      "declared_filename": "archive.zip",
+      "declared_content_type": "application/zip",
+      "content_length": 16,
+      "true_type": "PNG image",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "Image file \u2014 low inherent execution risk.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "gif_named_gif",
+    "path": "/a.gif",
+    "head_headers": {
+      "content-type": "image/gif"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "4749463839610000000000000000",
+    "result": {
+      "declared_filename": "a.gif",
+      "declared_content_type": "image/gif",
+      "content_length": 14,
+      "true_type": "GIF image",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "Image file \u2014 low inherent execution risk.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "get_404",
+    "path": "/missing.pdf",
+    "head_headers": {
+      "content-type": "application/pdf"
+    },
+    "get_status": 404,
+    "get_headers": {},
+    "body_hex": "4d5a",
+    "result": null
+  },
+  {
+    "name": "empty_body",
+    "path": "/empty.pdf",
+    "head_headers": {
+      "content-type": "application/pdf"
+    },
+    "get_status": 200,
+    "get_headers": {},
+    "body_hex": "",
+    "result": null
+  },
+  {
+    "name": "disposition_overrides_path",
+    "path": "/download?id=7",
+    "head_headers": {
+      "content-type": "application/octet-stream"
+    },
+    "get_status": 206,
+    "get_headers": {
+      "content-disposition": "attachment; filename=\"invoice.pdf\""
+    },
+    "body_hex": "4d5a000000000000000000000000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "invoice.pdf",
+      "declared_content_type": "application/octet-stream",
+      "content_length": 32,
+      "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "This is a Windows executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "rtl_override_name",
+    "path": "/%E2%80%AEfdp.exe",
+    "head_headers": {},
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "4d5a000000000000000000000000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "\u202efdp.exe",
+      "declared_content_type": null,
+      "content_length": 32,
+      "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "This is a Windows executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "head_length_kept",
+    "path": "/big.zip",
+    "head_headers": {
+      "content-type": "application/zip",
+      "content-length": "123456"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "504b0304000000000000000000000000000000000000000000000000000000000000",
+    "result": {
+      "declared_filename": "big.zip",
+      "declared_content_type": "application/zip",
+      "content_length": 123456,
+      "true_type": "ZIP archive (or Office/JAR/APK container)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "Archives can hide executables inside \u2014 inspect contents before extracting/running.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "shebang_txt",
+    "path": "/notes.txt",
+    "head_headers": {
+      "content-type": "application/x-sh"
+    },
+    "get_status": 200,
+    "get_headers": {},
+    "body_hex": "23212f62696e2f73680a",
+    "result": {
+      "declared_filename": "notes.txt",
+      "declared_content_type": "application/x-sh",
+      "content_length": 10,
+      "true_type": "Script with shebang (shell/interpreter)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "This is an executable script \u2014 running it executes arbitrary commands as you.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "macho_named_mp4",
+    "path": "/clip.mp4",
+    "head_headers": {
+      "content-type": "video/mp4"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "cffaedfe000000000000000000000000",
+    "result": {
+      "declared_filename": "clip.mp4",
+      "declared_content_type": "video/mp4",
+      "content_length": 16,
+      "true_type": "Mach-O executable (64-bit, little-endian)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": true,
+      "risk_note": "This is a macOS executable \u2014 running it grants it full access to your system.",
+      "hosting_domain": "127.0.0.1"
+    }
+  },
+  {
+    "name": "ole_named_xls",
+    "path": "/sheet.xls",
+    "head_headers": {
+      "content-type": "application/vnd.ms-excel"
+    },
+    "get_status": 206,
+    "get_headers": {},
+    "body_hex": "d0cf11e0a1b11ae10000000000000000",
+    "result": {
+      "declared_filename": "sheet.xls",
+      "declared_content_type": "application/vnd.ms-excel",
+      "content_length": 16,
+      "true_type": "Legacy MS Office / OLE compound file (.doc/.xls/.ppt/.msi)",
+      "true_type_source": "magic-bytes",
+      "type_mismatch": false,
+      "risk_note": "Legacy Office documents can carry macros \u2014 treat unexpected ones with caution.",
+      "hosting_domain": "127.0.0.1"
+    }
+  }
+]

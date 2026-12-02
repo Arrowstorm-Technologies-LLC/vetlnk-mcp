@@ -1,0 +1,112 @@
+[
+  {
+    "base": "http://a.com",
+    "location": "b",
+    "next": "http://a.com/b"
+  },
+  {
+    "base": "http://a.com/x/y",
+    "location": "../z",
+    "next": "http://a.com/z"
+  },
+  {
+    "base": "http://a.com/x/y",
+    "location": "//b.com/p",
+    "next": "http://b.com/p"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "https://B.COM:443/Q?x=1",
+    "next": "https://b.com/Q?x=1"
+  },
+  {
+    "base": "http://a.com/x#frag",
+    "location": "/n",
+    "next": "http://a.com/n#frag"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "https:/nohost",
+    "next": "https://a.com/nohost"
+  },
+  {
+    "base": "http://a.com:80/x",
+    "location": "/y",
+    "next": "http://a.com/y"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "/a b",
+    "next": "http://a.com/a%20b"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "?q=1",
+    "next": "http://a.com/x?q=1"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "http://b.com",
+    "next": "http://b.com"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "HTTP://C.com/%7e",
+    "next": "http://c.com/%7e"
+  },
+  {
+    "base": "https://a.com/x",
+    "location": "http://[::1]:8080/p",
+    "next": "http://[::1]:8080/p"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "g;x?y#s",
+    "next": "http://a.com/g;x?y#s"
+  },
+  {
+    "base": "http://a.com/b/c/d;p?q",
+    "location": "../../../g",
+    "next": "http://a.com/g"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "#f",
+    "next": "http://a.com/x#f"
+  },
+  {
+    "base": "http://a.com/b/c/d;p?q",
+    "location": "./g/.",
+    "next": "http://a.com/b/c/g/"
+  },
+  {
+    "base": "http://a.com/b/c/d;p?q",
+    "location": "g/../h",
+    "next": "http://a.com/b/c/h"
+  },
+  {
+    "base": "https://a.com:8443/x",
+    "location": "/y",
+    "next": "https://a.com:8443/y"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "https://b.com:8443",
+    "next": "https://b.com:8443"
+  },
+  {
+    "base": "http://a.com/x?old=1",
+    "location": "",
+    "next": "http://a.com/x?old=1"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "/p?q=a b&c=<d>",
+    "next": "http://a.com/p?q=a%20b&c=%3Cd%3E"
+  },
+  {
+    "base": "http://a.com/x",
+    "location": "http://b.com/a/./b/../c",
+    "next": "http://b.com/a/c"
+  }
+]

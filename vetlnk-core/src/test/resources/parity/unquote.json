@@ -1,0 +1,66 @@
+[
+  {
+    "text": "",
+    "result": ""
+  },
+  {
+    "text": "a=1",
+    "result": "a=1"
+  },
+  {
+    "text": "a=1&b=2",
+    "result": "a=1&b=2"
+  },
+  {
+    "text": "a=&b=2",
+    "result": "a=&b=2"
+  },
+  {
+    "text": "a&b=2",
+    "result": "a&b=2"
+  },
+  {
+    "text": "&&a=1&&",
+    "result": "&&a=1&&"
+  },
+  {
+    "text": "a=1=2",
+    "result": "a=1=2"
+  },
+  {
+    "text": "a+b=c+d",
+    "result": "a+b=c+d"
+  },
+  {
+    "text": "%61=%62",
+    "result": "a=b"
+  },
+  {
+    "text": "a=%E2%80%AE",
+    "result": "a=\u202e"
+  },
+  {
+    "text": "a=%ZZ",
+    "result": "a=%ZZ"
+  },
+  {
+    "text": "a=%",
+    "result": "a=%"
+  },
+  {
+    "text": "a=%e2%80",
+    "result": "a=\ufffd"
+  },
+  {
+    "text": "a=1;b=2",
+    "result": "a=1;b=2"
+  },
+  {
+    "text": "=1",
+    "result": "=1"
+  },
+  {
+    "text": "\u00e9=1&%C3%A9=2",
+    "result": "\u00e9=1&\u00e9=2"
+  }
+]

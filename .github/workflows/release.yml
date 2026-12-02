@@ -1,0 +1,42 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish release assets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Build and test
+        run: mvn -B -ntp verify
+
+      - name: MCP stdio smoke test against the packaged jar
+        run: python3 scripts/mcp_smoke.py vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar
+
+      - name: Collect assets
+        run: |
+          mkdir -p dist
+          cp vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar dist/
+          cp vetlnk-cli/target/vetlnk-cli-*-all.jar dist/
+          cp target/bom.json "dist/vetlnk-mcp-${GITHUB_REF_NAME}-sbom.cdx.json"
+          (cd dist && sha256sum * > SHA256SUMS)
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="$(awk "/^## \\[${GITHUB_REF_NAME#v}\\]/{flag=1;next}/^## \\[/{flag=0}flag" CHANGELOG.md)"
+          gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes "$notes" --verify-tag

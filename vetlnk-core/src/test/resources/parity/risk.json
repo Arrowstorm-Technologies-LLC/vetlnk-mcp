@@ -1,0 +1,1071 @@
+[
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [],
+      "final_url": null,
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Unknown",
+    "risk_reasons": [
+      "Not enough data was gathered to form a rating."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": {
+        "domain": "example.com",
+        "registered_on": "2000-01-01",
+        "age_days": 9000,
+        "registrar": null,
+        "error": null
+      },
+      "dnsbl_results": [
+        {
+          "list_name": "Spamhaus DBL",
+          "listed": false,
+          "detail": null,
+          "error": null
+        }
+      ],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [
+        {
+          "list_name": "Spamhaus DBL",
+          "listed": true,
+          "detail": "127.0.1.4",
+          "error": null
+        }
+      ],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "High Risk",
+    "risk_reasons": [
+      "Listed on Spamhaus DBL (127.0.1.4)."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [
+        {
+          "list_name": "SURBL",
+          "listed": true,
+          "detail": null,
+          "error": null
+        }
+      ],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "High Risk",
+    "risk_reasons": [
+      "Listed on SURBL (None)."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": {
+        "domain": "example.com",
+        "registered_on": "2026-07-10",
+        "age_days": 2,
+        "registrar": null,
+        "error": null
+      },
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "Domain registered only 2 day(s) ago \u2014 very freshly created."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": {
+        "domain": "example.com",
+        "registered_on": "2026-07-10",
+        "age_days": 7,
+        "registrar": null,
+        "error": null
+      },
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "Domain registered 7 days ago \u2014 under the 30-day freshness threshold."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": {
+        "domain": "example.com",
+        "registered_on": "2026-07-10",
+        "age_days": 29,
+        "registrar": null,
+        "error": null
+      },
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "Domain registered 29 days ago \u2014 under the 30-day freshness threshold."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": {
+        "domain": "example.com",
+        "registered_on": null,
+        "age_days": null,
+        "registrar": null,
+        "error": "failed"
+      },
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": {
+        "declared_filename": "invoice.pdf",
+        "declared_content_type": "application/pdf",
+        "content_length": 51200,
+        "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+        "true_type_source": "magic-bytes",
+        "type_mismatch": true,
+        "risk_note": "This is a Windows executable.",
+        "hosting_domain": "evil.example"
+      },
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "High Risk",
+    "risk_reasons": [
+      "Declared file 'invoice.pdf' does not match its true type (Windows PE executable (.exe/.dll/.scr/.com)) \u2014 a common malware-delivery trick."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": {
+        "declared_filename": "setup.exe",
+        "declared_content_type": "application/pdf",
+        "content_length": 51200,
+        "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+        "true_type_source": "magic-bytes",
+        "type_mismatch": false,
+        "risk_note": "This is a Windows executable.",
+        "hosting_domain": "evil.example"
+      },
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "Link serves an executable file (Windows PE executable (.exe/.dll/.scr/.com))."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": {
+        "declared_filename": "invoice.pdf",
+        "declared_content_type": "application/pdf",
+        "content_length": 51200,
+        "true_type": "PDF document",
+        "true_type_source": "magic-bytes",
+        "type_mismatch": false,
+        "risk_note": "This is a Windows executable.",
+        "hosting_domain": "evil.example"
+      },
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": {
+        "declared_filename": null,
+        "declared_content_type": "application/pdf",
+        "content_length": 51200,
+        "true_type": null,
+        "true_type_source": "magic-bytes",
+        "type_mismatch": true,
+        "risk_note": "This is a Windows executable.",
+        "hosting_domain": "evil.example"
+      },
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "High Risk",
+    "risk_reasons": [
+      "Declared file 'None' does not match its true type (None) \u2014 a common malware-delivery trick."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [
+        {
+          "name": "ip_literal_url",
+          "triggered": true,
+          "detail": "raw IP",
+          "severity": "medium"
+        },
+        {
+          "name": "suspicious_tld",
+          "triggered": true,
+          "detail": "bad tld",
+          "severity": "low"
+        }
+      ],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "raw IP",
+      "bad tld"
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [
+        {
+          "name": "x",
+          "triggered": true,
+          "detail": "weird severity",
+          "severity": "critical"
+        },
+        {
+          "name": "y",
+          "triggered": false,
+          "detail": "not triggered",
+          "severity": "high"
+        }
+      ],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "weird severity"
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": {
+            "issuer": "CN=Test CA",
+            "subject": "CN=host.example",
+            "not_before": "2026-01-01T00:00:00+00:00",
+            "not_after": "2027-01-01T00:00:00+00:00",
+            "age_days": 1,
+            "self_signed": true,
+            "san_mismatch": true,
+            "error": null
+          },
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Suspicious",
+    "risk_reasons": [
+      "Self-signed TLS certificate on https://example.com/.",
+      "TLS certificate SAN does not match hostname on https://example.com/.",
+      "TLS certificate issued within the last 2 days on https://example.com/."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": {
+            "issuer": "CN=Test CA",
+            "subject": "CN=host.example",
+            "not_before": "2026-01-01T00:00:00+00:00",
+            "not_after": "2027-01-01T00:00:00+00:00",
+            "age_days": null,
+            "self_signed": false,
+            "san_mismatch": false,
+            "error": "handshake failed"
+          },
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://down.example/",
+          "status_code": null,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": "boom"
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Unknown",
+    "risk_reasons": [
+      "Not enough data was gathered to form a rating."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://down.example/",
+          "status_code": null,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": ""
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [
+        {
+          "provider": "VirusTotal",
+          "available": true,
+          "malicious": 3,
+          "suspicious": null,
+          "harmless": null,
+          "total_engines": 90,
+          "permalink": null,
+          "screenshot_url": null,
+          "note": null,
+          "error": null
+        }
+      ],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "VirusTotal flagged as malicious by 3/90 engines."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [
+        {
+          "provider": "VirusTotal",
+          "available": true,
+          "malicious": 12,
+          "suspicious": null,
+          "harmless": null,
+          "total_engines": 0,
+          "permalink": null,
+          "screenshot_url": null,
+          "note": null,
+          "error": null
+        }
+      ],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Suspicious",
+    "risk_reasons": [
+      "VirusTotal flagged as malicious by 12 engines."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [
+        {
+          "provider": "VirusTotal",
+          "available": true,
+          "malicious": 0,
+          "suspicious": 2,
+          "harmless": null,
+          "total_engines": null,
+          "permalink": null,
+          "screenshot_url": null,
+          "note": null,
+          "error": null
+        }
+      ],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "VirusTotal flagged as suspicious by 2 engine(s)."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [
+        {
+          "provider": "urlscan.io",
+          "available": true,
+          "malicious": 1,
+          "suspicious": null,
+          "harmless": null,
+          "total_engines": null,
+          "permalink": null,
+          "screenshot_url": null,
+          "note": null,
+          "error": null
+        }
+      ],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "urlscan.io flagged as malicious by 1 engines."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [
+        {
+          "provider": "VirusTotal",
+          "available": false,
+          "malicious": null,
+          "suspicious": null,
+          "harmless": null,
+          "total_engines": null,
+          "permalink": null,
+          "screenshot_url": null,
+          "note": "no key",
+          "error": null
+        }
+      ],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Unknown",
+    "risk_reasons": [
+      "Not enough data was gathered to form a rating."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": {
+        "attempted": true,
+        "backend": "virustotal",
+        "verdict": "Malicious per sandbox",
+        "details": {},
+        "refused_reason": null
+      },
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Suspicious",
+    "risk_reasons": [
+      "Detonation verdict: Malicious per sandbox."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": {
+        "attempted": true,
+        "backend": "docker-static",
+        "verdict": "no static rule matches",
+        "details": {
+          "size_bytes": 10
+        },
+        "refused_reason": null
+      },
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Clean",
+    "risk_reasons": [
+      "No notable risk signals detected."
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [
+        {
+          "name": "brand_lookalike",
+          "triggered": true,
+          "detail": "looks like paypal",
+          "severity": "medium"
+        }
+      ],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "Low Risk",
+    "risk_reasons": [
+      "looks like paypal"
+    ]
+  },
+  {
+    "input": {
+      "input_url": "https://example.com/",
+      "hops": [
+        {
+          "url": "https://example.com/",
+          "status_code": 200,
+          "headers": {},
+          "elapsed_ms": 10.0,
+          "ip": null,
+          "asn": null,
+          "asn_org": null,
+          "tls": null,
+          "error": null
+        }
+      ],
+      "final_url": "https://example.com/",
+      "domain_info": null,
+      "dnsbl_results": [],
+      "heuristics": [
+        {
+          "name": "a",
+          "triggered": true,
+          "detail": "h1",
+          "severity": "high"
+        },
+        {
+          "name": "b",
+          "triggered": true,
+          "detail": "h2",
+          "severity": "high"
+        },
+        {
+          "name": "c",
+          "triggered": true,
+          "detail": "m",
+          "severity": "medium"
+        }
+      ],
+      "file_info": null,
+      "provider_verdicts": [],
+      "detonation": null,
+      "risk_level": "Unknown",
+      "risk_reasons": [],
+      "scan_errors": []
+    },
+    "risk_level": "High Risk",
+    "risk_reasons": [
+      "h1",
+      "h2",
+      "m"
+    ]
+  }
+]

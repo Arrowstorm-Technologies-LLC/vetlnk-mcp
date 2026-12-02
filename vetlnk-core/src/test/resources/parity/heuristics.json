@@ -1,0 +1,4277 @@
+[
+  {
+    "final_url": "https://example.com/",
+    "hop_urls": [
+      "https://example.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/about",
+    "hop_urls": [
+      "https://example.com/about"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://8.8.8.8/path",
+    "hop_urls": [
+      "http://8.8.8.8/path"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": true,
+        "detail": "URL uses a raw IP address (8.8.8.8) instead of a domain name \u2014 legitimate sites rarely link directly to IPs.",
+        "severity": "medium"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://xn--pypal-4ve.com/login",
+    "hop_urls": [
+      "https://xn--pypal-4ve.com/login"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": true,
+        "detail": "Host contains punycode-encoded label (xn--pypal-4ve.com) \u2014 often used to spoof look-alike brand domains with non-ASCII characters.",
+        "severity": "high"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'xn--pypal-4ve.com' looks like a one-character typosquat of 'paypal' \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://paypa1-secure.tk/",
+    "hop_urls": [
+      "https://paypa1-secure.tk/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'paypa1-secure.tk' looks like a one-character typosquat of 'paypal' \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": true,
+        "detail": "TLD '.tk' is disproportionately used for abuse/phishing campaigns.",
+        "severity": "low"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://paypal.com/",
+    "hop_urls": [
+      "https://paypal.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://freebies.zip/",
+    "hop_urls": [
+      "https://freebies.zip/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": true,
+        "detail": "TLD '.zip' is disproportionately used for abuse/phishing campaigns.",
+        "severity": "low"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/reset?token=abc123&next=/account",
+    "hop_urls": [
+      "https://example.com/reset?token=abc123&next=/account"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): token, next.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://real-bank.com@evil.example/phish",
+    "hop_urls": [
+      "https://real-bank.com@evil.example/phish"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": true,
+        "detail": "URL embeds an '@' before the host \u2014 everything before it is ignored by browsers and commonly used to disguise the real destination.",
+        "severity": "high"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "hop_urls": [
+      "https://example.com/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": true,
+        "detail": "Path/query has high entropy (5.24 bits/char) \u2014 consistent with randomly-generated tracking or payload-hiding paths.",
+        "severity": "low"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "HTTPS://WWW.Example.COM:8443/Path",
+    "hop_urls": [
+      "HTTPS://WWW.Example.COM:8443/Path"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://my_host.example.com/x",
+    "hop_urls": [
+      "https://my_host.example.com/x"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://[::1]:8080/admin",
+    "hop_urls": [
+      "http://[::1]:8080/admin"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": true,
+        "detail": "URL uses a raw IP address (::1) instead of a domain name \u2014 legitimate sites rarely link directly to IPs.",
+        "severity": "medium"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://[fe80::1%25eth0]/",
+    "hop_urls": [
+      "http://[fe80::1%25eth0]/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": true,
+        "detail": "URL uses a raw IP address (fe80::1%25eth0) instead of a domain name \u2014 legitimate sites rarely link directly to IPs.",
+        "severity": "medium"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://[::ffff:192.168.0.1]/",
+    "hop_urls": [
+      "http://[::ffff:192.168.0.1]/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": true,
+        "detail": "URL uses a raw IP address (::ffff:192.168.0.1) instead of a domain name \u2014 legitimate sites rarely link directly to IPs.",
+        "severity": "medium"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://[1.2.3.4]/",
+    "hop_urls": [
+      "http://[1.2.3.4]/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://[v1.fe]/",
+    "hop_urls": [
+      "http://[v1.fe]/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://[vx.fe]/",
+    "hop_urls": [
+      "http://[vx.fe]/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://[::1/",
+    "hop_urls": [
+      "http://[::1/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://::1]/",
+    "hop_urls": [
+      "http://::1]/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://x[::1]/",
+    "hop_urls": [
+      "http://x[::1]/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://[::1]x/",
+    "hop_urls": [
+      "http://[::1]x/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "http://010.0.0.1/",
+    "hop_urls": [
+      "http://010.0.0.1/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://256.1.1.1/",
+    "hop_urls": [
+      "http://256.1.1.1/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://1.2.3/",
+    "hop_urls": [
+      "http://1.2.3/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://0.0.0.0/",
+    "hop_urls": [
+      "http://0.0.0.0/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": true,
+        "detail": "URL uses a raw IP address (0.0.0.0) instead of a domain name \u2014 legitimate sites rarely link directly to IPs.",
+        "severity": "medium"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "http://user:pass@host.example.com:99/p",
+    "hop_urls": [
+      "http://user:pass@host.example.com:99/p"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": true,
+        "detail": "URL embeds an '@' before the host \u2014 everything before it is ignored by browsers and commonly used to disguise the real destination.",
+        "severity": "high"
+      }
+    ]
+  },
+  {
+    "final_url": "https://a@b@c.example/",
+    "hop_urls": [
+      "https://a@b@c.example/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": true,
+        "detail": "URL embeds an '@' before the host \u2014 everything before it is ignored by browsers and commonly used to disguise the real destination.",
+        "severity": "high"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/path with spaces?q=a b",
+    "hop_urls": [
+      "https://example.com/path with spaces?q=a b"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "  https://leading-space.example/",
+    "hop_urls": [
+      "  https://leading-space.example/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://tab\tnew\nline.example/x",
+    "hop_urls": [
+      "https://tab\tnew\nline.example/x"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "example.com",
+    "hop_urls": [
+      "example.com"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "example.com/path?q=1",
+    "hop_urls": [
+      "example.com/path?q=1"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "ftp://files.example/readme.txt",
+    "hop_urls": [
+      "ftp://files.example/readme.txt"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "mailto:someone@example.com",
+    "hop_urls": [
+      "mailto:someone@example.com"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "//protocol-relative.example/x",
+    "hop_urls": [
+      "//protocol-relative.example/x"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://exa\u2100mple.com/",
+    "hop_urls": [
+      "https://exa\u2100mple.com/"
+    ],
+    "error": true
+  },
+  {
+    "final_url": "https://b\u00fccher.example/",
+    "hop_urls": [
+      "https://b\u00fccher.example/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://\u0440\u0430\u0443\u0440\u0430l.com/",
+    "hop_urls": [
+      "https://\u0440\u0430\u0443\u0440\u0430l.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://g00gle.com/",
+    "hop_urls": [
+      "https://g00gle.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://gooogle.com/",
+    "hop_urls": [
+      "https://gooogle.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'gooogle.com' looks like a one-character typosquat of 'google' \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://microsft-login.com/",
+    "hop_urls": [
+      "https://microsft-login.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'microsft-login.com' looks like a one-character typosquat of 'microsoft' \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://secure-paypal.com/",
+    "hop_urls": [
+      "https://secure-paypal.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://paypal-login-verify-account.com/",
+    "hop_urls": [
+      "https://paypal-login-verify-account.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://amazon.co.uk/",
+    "hop_urls": [
+      "https://amazon.co.uk/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://appleid.apple.com/",
+    "hop_urls": [
+      "https://appleid.apple.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://dhl-tracking.top/",
+    "hop_urls": [
+      "https://dhl-tracking.top/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": true,
+        "detail": "TLD '.top' is disproportionately used for abuse/phishing campaigns.",
+        "severity": "low"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://irs-gov.click/refund",
+    "hop_urls": [
+      "https://irs-gov.click/refund"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'irs-gov.click' embeds brand name 'irs' but isn't the brand's own domain \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": true,
+        "detail": "TLD '.click' is disproportionately used for abuse/phishing campaigns.",
+        "severity": "low"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://steamcommunity.com/",
+    "hop_urls": [
+      "https://steamcommunity.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://discordapp.com/",
+    "hop_urls": [
+      "https://discordapp.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'discordapp.com' embeds brand name 'discord' but isn't the brand's own domain \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://disc0rd.gift/",
+    "hop_urls": [
+      "https://disc0rd.gift/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": true,
+        "detail": "Domain 'disc0rd.gift' looks like a one-character typosquat of 'discord' \u2014 a common phishing pattern.",
+        "severity": "medium"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://localhost/",
+    "hop_urls": [
+      "https://localhost/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com./",
+    "hop_urls": [
+      "https://example.com./"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://.example.com/",
+    "hop_urls": [
+      "https://.example.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example/",
+    "hop_urls": [
+      "https://example/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?token=",
+    "hop_urls": [
+      "https://example.com/?token="
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?token",
+    "hop_urls": [
+      "https://example.com/?token"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?Token=1&TOKEN=2&url=x&url=y&a=1",
+    "hop_urls": [
+      "https://example.com/?Token=1&TOKEN=2&url=x&url=y&a=1"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): Token, TOKEN, url.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?%74oken=1&re%64irect=2",
+    "hop_urls": [
+      "https://example.com/?%74oken=1&re%64irect=2"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): token, redirect.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?next+=1&+login=2",
+    "hop_urls": [
+      "https://example.com/?next+=1&+login=2"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?a=1;token=2",
+    "hop_urls": [
+      "https://example.com/?a=1;token=2"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/#token=abc",
+    "hop_urls": [
+      "https://example.com/#token=abc"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?q=%E2%80%AE&otp=1",
+    "hop_urls": [
+      "https://example.com/?q=%E2%80%AE&otp=1"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): otp.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/?q=%ZZ&session=%",
+    "hop_urls": [
+      "https://example.com/?q=%ZZ&session=%"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): session.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ",
+    "hop_urls": [
+      "https://example.com/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": true,
+        "detail": "Path/query has high entropy (4.74 bits/char) \u2014 consistent with randomly-generated tracking or payload-hiding paths.",
+        "severity": "low"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/abcdefghijklmnopqrstu",
+    "hop_urls": [
+      "https://example.com/abcdefghijklmnopqrstu"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": true,
+        "detail": "Path/query has high entropy (4.46 bits/char) \u2014 consistent with randomly-generated tracking or payload-hiding paths.",
+        "severity": "low"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121",
+    "hop_urls": [
+      "https://example.com/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": true,
+        "detail": "Path/query has high entropy (4.46 bits/char) \u2014 consistent with randomly-generated tracking or payload-hiding paths.",
+        "severity": "low"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a",
+    "hop_urls": [
+      "https://example.com/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://xn--80ak6aa92e.com/",
+    "hop_urls": [
+      "https://xn--80ak6aa92e.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": true,
+        "detail": "Host contains punycode-encoded label (xn--80ak6aa92e.com) \u2014 often used to spoof look-alike brand domains with non-ASCII characters.",
+        "severity": "high"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://sub.xn--80ak6aa92e.com/",
+    "hop_urls": [
+      "https://sub.xn--80ak6aa92e.com/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": true,
+        "detail": "Host contains punycode-encoded label (sub.xn--80ak6aa92e.com) \u2014 often used to spoof look-alike brand domains with non-ASCII characters.",
+        "severity": "high"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "javascript:alert(1)",
+    "hop_urls": [
+      "javascript:alert(1)"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "data:text/html,hello",
+    "hop_urls": [
+      "data:text/html,hello"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://",
+    "hop_urls": [
+      "https://"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "",
+    "hop_urls": [
+      ""
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com:notaport/",
+    "hop_urls": [
+      "https://example.com:notaport/"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://EXAMPLE.zip",
+    "hop_urls": [
+      "https://EXAMPLE.zip"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": true,
+        "detail": "TLD '.zip' is disproportionately used for abuse/phishing campaigns.",
+        "severity": "low"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://evil.example/redirect?url=https://paypal.com&continue=1",
+    "hop_urls": [
+      "https://evil.example/redirect?url=https://paypal.com&continue=1"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": true,
+        "detail": "Path/query has high entropy (4.30 bits/char) \u2014 consistent with randomly-generated tracking or payload-hiding paths.",
+        "severity": "low"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": true,
+        "detail": "Query string carries sensitive-sounding parameter(s): url, continue.",
+        "severity": "low"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/5",
+    "hop_urls": [
+      "https://example.com/0",
+      "https://example.com/1",
+      "https://example.com/2",
+      "https://example.com/3",
+      "https://example.com/4",
+      "https://example.com/5"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": true,
+        "detail": "5 redirect hops before landing \u2014 chains this long are often used to evade link scanners or obscure the final destination.",
+        "severity": "medium"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/4",
+    "hop_urls": [
+      "https://example.com/0",
+      "https://example.com/1",
+      "https://example.com/2",
+      "https://example.com/3",
+      "https://example.com/4"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/b",
+    "hop_urls": [
+      "https://example.com/a",
+      "https://example.com/b"
+    ],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  },
+  {
+    "final_url": "https://example.com/",
+    "hop_urls": [],
+    "error": false,
+    "findings": [
+      {
+        "name": "punycode_domain",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "brand_lookalike",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_tld",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "ip_literal_url",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "excessive_redirect_depth",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "high_url_entropy",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "suspicious_query_params",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      },
+      {
+        "name": "userinfo_obfuscation",
+        "triggered": false,
+        "detail": "",
+        "severity": "info"
+      }
+    ]
+  }
+]

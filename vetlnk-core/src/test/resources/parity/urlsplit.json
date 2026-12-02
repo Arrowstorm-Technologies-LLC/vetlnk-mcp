@@ -1,0 +1,730 @@
+[
+  {
+    "url": "https://example.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/about",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/about",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "http://8.8.8.8/path",
+    "error": false,
+    "scheme": "http",
+    "netloc": "8.8.8.8",
+    "path": "/path",
+    "query": "",
+    "fragment": "",
+    "hostname": "8.8.8.8"
+  },
+  {
+    "url": "https://xn--pypal-4ve.com/login",
+    "error": false,
+    "scheme": "https",
+    "netloc": "xn--pypal-4ve.com",
+    "path": "/login",
+    "query": "",
+    "fragment": "",
+    "hostname": "xn--pypal-4ve.com"
+  },
+  {
+    "url": "https://paypa1-secure.tk/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "paypa1-secure.tk",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "paypa1-secure.tk"
+  },
+  {
+    "url": "https://paypal.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "paypal.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "paypal.com"
+  },
+  {
+    "url": "https://freebies.zip/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "freebies.zip",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "freebies.zip"
+  },
+  {
+    "url": "https://example.com/reset?token=abc123&next=/account",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/reset",
+    "query": "token=abc123&next=/account",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://real-bank.com@evil.example/phish",
+    "error": false,
+    "scheme": "https",
+    "netloc": "real-bank.com@evil.example",
+    "path": "/phish",
+    "query": "",
+    "fragment": "",
+    "hostname": "evil.example"
+  },
+  {
+    "url": "https://example.com/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "HTTPS://WWW.Example.COM:8443/Path",
+    "error": false,
+    "scheme": "https",
+    "netloc": "WWW.Example.COM:8443",
+    "path": "/Path",
+    "query": "",
+    "fragment": "",
+    "hostname": "www.example.com"
+  },
+  {
+    "url": "https://my_host.example.com/x",
+    "error": false,
+    "scheme": "https",
+    "netloc": "my_host.example.com",
+    "path": "/x",
+    "query": "",
+    "fragment": "",
+    "hostname": "my_host.example.com"
+  },
+  {
+    "url": "http://[::1]:8080/admin",
+    "error": false,
+    "scheme": "http",
+    "netloc": "[::1]:8080",
+    "path": "/admin",
+    "query": "",
+    "fragment": "",
+    "hostname": "::1"
+  },
+  {
+    "url": "http://[fe80::1%25eth0]/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "[fe80::1%25eth0]",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "fe80::1%25eth0"
+  },
+  {
+    "url": "http://[::ffff:192.168.0.1]/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "[::ffff:192.168.0.1]",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "::ffff:192.168.0.1"
+  },
+  {
+    "url": "http://[1.2.3.4]/",
+    "error": true
+  },
+  {
+    "url": "http://[v1.fe]/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "[v1.fe]",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "v1.fe"
+  },
+  {
+    "url": "http://[vx.fe]/",
+    "error": true
+  },
+  {
+    "url": "http://[::1/",
+    "error": true
+  },
+  {
+    "url": "http://::1]/",
+    "error": true
+  },
+  {
+    "url": "http://x[::1]/",
+    "error": true
+  },
+  {
+    "url": "http://[::1]x/",
+    "error": true
+  },
+  {
+    "url": "http://010.0.0.1/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "010.0.0.1",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "010.0.0.1"
+  },
+  {
+    "url": "http://256.1.1.1/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "256.1.1.1",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "256.1.1.1"
+  },
+  {
+    "url": "http://1.2.3/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "1.2.3",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "1.2.3"
+  },
+  {
+    "url": "http://0.0.0.0/",
+    "error": false,
+    "scheme": "http",
+    "netloc": "0.0.0.0",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "0.0.0.0"
+  },
+  {
+    "url": "http://user:pass@host.example.com:99/p",
+    "error": false,
+    "scheme": "http",
+    "netloc": "user:pass@host.example.com:99",
+    "path": "/p",
+    "query": "",
+    "fragment": "",
+    "hostname": "host.example.com"
+  },
+  {
+    "url": "https://a@b@c.example/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "a@b@c.example",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "c.example"
+  },
+  {
+    "url": "https://example.com/path with spaces?q=a b",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/path with spaces",
+    "query": "q=a b",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "  https://leading-space.example/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "leading-space.example",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "leading-space.example"
+  },
+  {
+    "url": "https://tab\tnew\nline.example/x",
+    "error": false,
+    "scheme": "https",
+    "netloc": "tabnewline.example",
+    "path": "/x",
+    "query": "",
+    "fragment": "",
+    "hostname": "tabnewline.example"
+  },
+  {
+    "url": "example.com",
+    "error": false,
+    "scheme": "",
+    "netloc": "",
+    "path": "example.com",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "example.com/path?q=1",
+    "error": false,
+    "scheme": "",
+    "netloc": "",
+    "path": "example.com/path",
+    "query": "q=1",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "ftp://files.example/readme.txt",
+    "error": false,
+    "scheme": "ftp",
+    "netloc": "files.example",
+    "path": "/readme.txt",
+    "query": "",
+    "fragment": "",
+    "hostname": "files.example"
+  },
+  {
+    "url": "mailto:someone@example.com",
+    "error": false,
+    "scheme": "mailto",
+    "netloc": "",
+    "path": "someone@example.com",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "//protocol-relative.example/x",
+    "error": false,
+    "scheme": "",
+    "netloc": "protocol-relative.example",
+    "path": "/x",
+    "query": "",
+    "fragment": "",
+    "hostname": "protocol-relative.example"
+  },
+  {
+    "url": "https://exa\u2100mple.com/",
+    "error": true
+  },
+  {
+    "url": "https://b\u00fccher.example/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "b\u00fccher.example",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "b\u00fccher.example"
+  },
+  {
+    "url": "https://\u0440\u0430\u0443\u0440\u0430l.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "\u0440\u0430\u0443\u0440\u0430l.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "\u0440\u0430\u0443\u0440\u0430l.com"
+  },
+  {
+    "url": "https://g00gle.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "g00gle.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "g00gle.com"
+  },
+  {
+    "url": "https://gooogle.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "gooogle.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "gooogle.com"
+  },
+  {
+    "url": "https://microsft-login.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "microsft-login.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "microsft-login.com"
+  },
+  {
+    "url": "https://secure-paypal.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "secure-paypal.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "secure-paypal.com"
+  },
+  {
+    "url": "https://paypal-login-verify-account.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "paypal-login-verify-account.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "paypal-login-verify-account.com"
+  },
+  {
+    "url": "https://amazon.co.uk/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "amazon.co.uk",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "amazon.co.uk"
+  },
+  {
+    "url": "https://appleid.apple.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "appleid.apple.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "appleid.apple.com"
+  },
+  {
+    "url": "https://dhl-tracking.top/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "dhl-tracking.top",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "dhl-tracking.top"
+  },
+  {
+    "url": "https://irs-gov.click/refund",
+    "error": false,
+    "scheme": "https",
+    "netloc": "irs-gov.click",
+    "path": "/refund",
+    "query": "",
+    "fragment": "",
+    "hostname": "irs-gov.click"
+  },
+  {
+    "url": "https://steamcommunity.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "steamcommunity.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "steamcommunity.com"
+  },
+  {
+    "url": "https://discordapp.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "discordapp.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "discordapp.com"
+  },
+  {
+    "url": "https://disc0rd.gift/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "disc0rd.gift",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "disc0rd.gift"
+  },
+  {
+    "url": "https://localhost/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "localhost",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "localhost"
+  },
+  {
+    "url": "https://example.com./",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com.",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com."
+  },
+  {
+    "url": "https://.example.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": ".example.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": ".example.com"
+  },
+  {
+    "url": "https://example/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "example"
+  },
+  {
+    "url": "https://example.com/?token=",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "token=",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?token",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "token",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?Token=1&TOKEN=2&url=x&url=y&a=1",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "Token=1&TOKEN=2&url=x&url=y&a=1",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?%74oken=1&re%64irect=2",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "%74oken=1&re%64irect=2",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?next+=1&+login=2",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "next+=1&+login=2",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?a=1;token=2",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "a=1;token=2",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/#token=abc",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "",
+    "fragment": "token=abc",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?q=%E2%80%AE&otp=1",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "q=%E2%80%AE&otp=1",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/?q=%ZZ&session=%",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/",
+    "query": "q=%ZZ&session=%",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/abcdefghijklmnopqrstu",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/abcdefghijklmnopqrstu",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://example.com/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com",
+    "path": "/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://xn--80ak6aa92e.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "xn--80ak6aa92e.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "xn--80ak6aa92e.com"
+  },
+  {
+    "url": "https://sub.xn--80ak6aa92e.com/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "sub.xn--80ak6aa92e.com",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "sub.xn--80ak6aa92e.com"
+  },
+  {
+    "url": "javascript:alert(1)",
+    "error": false,
+    "scheme": "javascript",
+    "netloc": "",
+    "path": "alert(1)",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "data:text/html,hello",
+    "error": false,
+    "scheme": "data",
+    "netloc": "",
+    "path": "text/html,hello",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "https://",
+    "error": false,
+    "scheme": "https",
+    "netloc": "",
+    "path": "",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "",
+    "error": false,
+    "scheme": "",
+    "netloc": "",
+    "path": "",
+    "query": "",
+    "fragment": "",
+    "hostname": null
+  },
+  {
+    "url": "https://example.com:notaport/",
+    "error": false,
+    "scheme": "https",
+    "netloc": "example.com:notaport",
+    "path": "/",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.com"
+  },
+  {
+    "url": "https://EXAMPLE.zip",
+    "error": false,
+    "scheme": "https",
+    "netloc": "EXAMPLE.zip",
+    "path": "",
+    "query": "",
+    "fragment": "",
+    "hostname": "example.zip"
+  },
+  {
+    "url": "https://evil.example/redirect?url=https://paypal.com&continue=1",
+    "error": false,
+    "scheme": "https",
+    "netloc": "evil.example",
+    "path": "/redirect",
+    "query": "url=https://paypal.com&continue=1",
+    "fragment": "",
+    "hostname": "evil.example"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "text": "",
+    "entropy": 0.0
+  },
+  {
+    "text": "a",
+    "entropy": -0.0
+  },
+  {
+    "text": "aaaa",
+    "entropy": -0.0
+  },
+  {
+    "text": "ab",
+    "entropy": 1.0
+  },
+  {
+    "text": "abc",
+    "entropy": 1.584962500721156
+  },
+  {
+    "text": "/about",
+    "entropy": 2.584962500721156
+  },
+  {
+    "text": "/resettoken=abc123&next=/account",
+    "entropy": 3.952819531114783
+  },
+  {
+    "text": "/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "entropy": 5.243856189774725
+  },
+  {
+    "text": "\ud83d\ude00\ud83d\ude01",
+    "entropy": 1.0
+  },
+  {
+    "text": "\u00e9e\u0301",
+    "entropy": 1.584962500721156
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "url": "https://example.com/",
+    "normalized": "https://example.com/",
+    "note": null
+  },
+  {
+    "url": "https://example.com/about",
+    "normalized": "https://example.com/about",
+    "note": null
+  },
+  {
+    "url": "http://8.8.8.8/path",
+    "normalized": "http://8.8.8.8/path",
+    "note": null
+  },
+  {
+    "url": "https://xn--pypal-4ve.com/login",
+    "normalized": "https://xn--pypal-4ve.com/login",
+    "note": null
+  },
+  {
+    "url": "https://paypa1-secure.tk/",
+    "normalized": "https://paypa1-secure.tk/",
+    "note": null
+  },
+  {
+    "url": "https://paypal.com/",
+    "normalized": "https://paypal.com/",
+    "note": null
+  },
+  {
+    "url": "https://freebies.zip/",
+    "normalized": "https://freebies.zip/",
+    "note": null
+  },
+  {
+    "url": "https://example.com/reset?token=abc123&next=/account",
+    "normalized": "https://example.com/reset?token=abc123&next=/account",
+    "note": null
+  },
+  {
+    "url": "https://real-bank.com@evil.example/phish",
+    "normalized": "https://real-bank.com@evil.example/phish",
+    "note": null
+  },
+  {
+    "url": "https://example.com/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "normalized": "https://example.com/a8x2kZ9pQmR7vT3nL5cW1eY6uI0oP4sD8fG2hJ6kM9nB3vC7x",
+    "note": null
+  },
+  {
+    "url": "HTTPS://WWW.Example.COM:8443/Path",
+    "normalized": "HTTPS://WWW.Example.COM:8443/Path",
+    "note": null
+  },
+  {
+    "url": "https://my_host.example.com/x",
+    "normalized": "https://my_host.example.com/x",
+    "note": null
+  },
+  {
+    "url": "http://[::1]:8080/admin",
+    "normalized": "http://[::1]:8080/admin",
+    "note": null
+  },
+  {
+    "url": "http://[fe80::1%25eth0]/",
+    "normalized": "http://[fe80::1%25eth0]/",
+    "note": null
+  },
+  {
+    "url": "http://[::ffff:192.168.0.1]/",
+    "normalized": "http://[::ffff:192.168.0.1]/",
+    "note": null
+  },
+  {
+    "url": "http://[1.2.3.4]/",
+    "normalized": "http://[1.2.3.4]/",
+    "note": null
+  },
+  {
+    "url": "http://[v1.fe]/",
+    "normalized": "http://[v1.fe]/",
+    "note": null
+  },
+  {
+    "url": "http://[vx.fe]/",
+    "normalized": "http://[vx.fe]/",
+    "note": null
+  },
+  {
+    "url": "http://[::1/",
+    "normalized": "http://[::1/",
+    "note": null
+  },
+  {
+    "url": "http://::1]/",
+    "normalized": "http://::1]/",
+    "note": null
+  },
+  {
+    "url": "http://x[::1]/",
+    "normalized": "http://x[::1]/",
+    "note": null
+  },
+  {
+    "url": "http://[::1]x/",
+    "normalized": "http://[::1]x/",
+    "note": null
+  },
+  {
+    "url": "http://010.0.0.1/",
+    "normalized": "http://010.0.0.1/",
+    "note": null
+  },
+  {
+    "url": "http://256.1.1.1/",
+    "normalized": "http://256.1.1.1/",
+    "note": null
+  },
+  {
+    "url": "http://1.2.3/",
+    "normalized": "http://1.2.3/",
+    "note": null
+  },
+  {
+    "url": "http://0.0.0.0/",
+    "normalized": "http://0.0.0.0/",
+    "note": null
+  },
+  {
+    "url": "http://user:pass@host.example.com:99/p",
+    "normalized": "http://user:pass@host.example.com:99/p",
+    "note": null
+  },
+  {
+    "url": "https://a@b@c.example/",
+    "normalized": "https://a@b@c.example/",
+    "note": null
+  },
+  {
+    "url": "https://example.com/path with spaces?q=a b",
+    "normalized": "https://example.com/path with spaces?q=a b",
+    "note": null
+  },
+  {
+    "url": "  https://leading-space.example/",
+    "normalized": "  https://leading-space.example/",
+    "note": null
+  },
+  {
+    "url": "https://tab\tnew\nline.example/x",
+    "normalized": "https://tab\tnew\nline.example/x",
+    "note": null
+  },
+  {
+    "url": "example.com",
+    "normalized": "https://example.com",
+    "note": "no scheme in 'example.com' \u2014 assuming https://"
+  },
+  {
+    "url": "example.com/path?q=1",
+    "normalized": "https://example.com/path?q=1",
+    "note": "no scheme in 'example.com/path?q=1' \u2014 assuming https://"
+  },
+  {
+    "url": "ftp://files.example/readme.txt",
+    "normalized": "ftp://files.example/readme.txt",
+    "note": null
+  },
+  {
+    "url": "mailto:someone@example.com",
+    "normalized": "https://mailto:someone@example.com",
+    "note": "no scheme in 'mailto:someone@example.com' \u2014 assuming https://"
+  },
+  {
+    "url": "//protocol-relative.example/x",
+    "normalized": "https:////protocol-relative.example/x",
+    "note": "no scheme in '//protocol-relative.example/x' \u2014 assuming https://"
+  },
+  {
+    "url": "https://exa\u2100mple.com/",
+    "normalized": "https://exa\u2100mple.com/",
+    "note": null
+  },
+  {
+    "url": "https://b\u00fccher.example/",
+    "normalized": "https://b\u00fccher.example/",
+    "note": null
+  },
+  {
+    "url": "https://\u0440\u0430\u0443\u0440\u0430l.com/",
+    "normalized": "https://\u0440\u0430\u0443\u0440\u0430l.com/",
+    "note": null
+  },
+  {
+    "url": "https://g00gle.com/",
+    "normalized": "https://g00gle.com/",
+    "note": null
+  },
+  {
+    "url": "https://gooogle.com/",
+    "normalized": "https://gooogle.com/",
+    "note": null
+  },
+  {
+    "url": "https://microsft-login.com/",
+    "normalized": "https://microsft-login.com/",
+    "note": null
+  },
+  {
+    "url": "https://secure-paypal.com/",
+    "normalized": "https://secure-paypal.com/",
+    "note": null
+  },
+  {
+    "url": "https://paypal-login-verify-account.com/",
+    "normalized": "https://paypal-login-verify-account.com/",
+    "note": null
+  },
+  {
+    "url": "https://amazon.co.uk/",
+    "normalized": "https://amazon.co.uk/",
+    "note": null
+  },
+  {
+    "url": "https://appleid.apple.com/",
+    "normalized": "https://appleid.apple.com/",
+    "note": null
+  },
+  {
+    "url": "https://dhl-tracking.top/",
+    "normalized": "https://dhl-tracking.top/",
+    "note": null
+  },
+  {
+    "url": "https://irs-gov.click/refund",
+    "normalized": "https://irs-gov.click/refund",
+    "note": null
+  },
+  {
+    "url": "https://steamcommunity.com/",
+    "normalized": "https://steamcommunity.com/",
+    "note": null
+  },
+  {
+    "url": "https://discordapp.com/",
+    "normalized": "https://discordapp.com/",
+    "note": null
+  },
+  {
+    "url": "https://disc0rd.gift/",
+    "normalized": "https://disc0rd.gift/",
+    "note": null
+  },
+  {
+    "url": "https://localhost/",
+    "normalized": "https://localhost/",
+    "note": null
+  },
+  {
+    "url": "https://example.com./",
+    "normalized": "https://example.com./",
+    "note": null
+  },
+  {
+    "url": "https://.example.com/",
+    "normalized": "https://.example.com/",
+    "note": null
+  },
+  {
+    "url": "https://example/",
+    "normalized": "https://example/",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?token=",
+    "normalized": "https://example.com/?token=",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?token",
+    "normalized": "https://example.com/?token",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?Token=1&TOKEN=2&url=x&url=y&a=1",
+    "normalized": "https://example.com/?Token=1&TOKEN=2&url=x&url=y&a=1",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?%74oken=1&re%64irect=2",
+    "normalized": "https://example.com/?%74oken=1&re%64irect=2",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?next+=1&+login=2",
+    "normalized": "https://example.com/?next+=1&+login=2",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?a=1;token=2",
+    "normalized": "https://example.com/?a=1;token=2",
+    "note": null
+  },
+  {
+    "url": "https://example.com/#token=abc",
+    "normalized": "https://example.com/#token=abc",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?q=%E2%80%AE&otp=1",
+    "normalized": "https://example.com/?q=%E2%80%AE&otp=1",
+    "note": null
+  },
+  {
+    "url": "https://example.com/?q=%ZZ&session=%",
+    "normalized": "https://example.com/?q=%ZZ&session=%",
+    "note": null
+  },
+  {
+    "url": "https://example.com/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ",
+    "normalized": "https://example.com/aB3dE5fG7hJ9kL1mN3pQ5rS7tV9wX1yZ",
+    "note": null
+  },
+  {
+    "url": "https://example.com/abcdefghijklmnopqrstu",
+    "normalized": "https://example.com/abcdefghijklmnopqrstu",
+    "note": null
+  },
+  {
+    "url": "https://example.com/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121",
+    "normalized": "https://example.com/\u00e9\u00e8\u00ea\u00eb\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121",
+    "note": null
+  },
+  {
+    "url": "https://example.com/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a",
+    "normalized": "https://example.com/\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude03\ud83d\ude04\ud83d\ude05\ud83d\ude06\ud83d\ude07\ud83d\ude08\ud83d\ude09\ud83d\ude0a",
+    "note": null
+  },
+  {
+    "url": "https://xn--80ak6aa92e.com/",
+    "normalized": "https://xn--80ak6aa92e.com/",
+    "note": null
+  },
+  {
+    "url": "https://sub.xn--80ak6aa92e.com/",
+    "normalized": "https://sub.xn--80ak6aa92e.com/",
+    "note": null
+  },
+  {
+    "url": "javascript:alert(1)",
+    "normalized": "https://javascript:alert(1)",
+    "note": "no scheme in 'javascript:alert(1)' \u2014 assuming https://"
+  },
+  {
+    "url": "data:text/html,hello",
+    "normalized": "https://data:text/html,hello",
+    "note": "no scheme in 'data:text/html,hello' \u2014 assuming https://"
+  },
+  {
+    "url": "https://",
+    "normalized": "https://",
+    "note": null
+  },
+  {
+    "url": "",
+    "normalized": "https://",
+    "note": "no scheme in '' \u2014 assuming https://"
+  },
+  {
+    "url": "https://example.com:notaport/",
+    "normalized": "https://example.com:notaport/",
+    "note": null
+  },
+  {
+    "url": "https://EXAMPLE.zip",
+    "normalized": "https://EXAMPLE.zip",
+    "note": null
+  },
+  {
+    "url": "https://evil.example/redirect?url=https://paypal.com&continue=1",
+    "normalized": "https://evil.example/redirect?url=https://paypal.com&continue=1",
+    "note": null
+  }
+]

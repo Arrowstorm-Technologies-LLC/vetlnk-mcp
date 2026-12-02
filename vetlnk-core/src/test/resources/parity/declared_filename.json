@@ -1,0 +1,52 @@
+[
+  {
+    "url": "http://h.example/download",
+    "content_disposition": "attachment; filename=\"report.pdf\"",
+    "filename": "report.pdf"
+  },
+  {
+    "url": "http://h.example/download",
+    "content_disposition": "attachment; filename=report.pdf;",
+    "filename": "report.pdf"
+  },
+  {
+    "url": "http://h.example/download",
+    "content_disposition": "attachment; filename=\"%E2%80%AEfdp.exe\"",
+    "filename": "\u202efdp.exe"
+  },
+  {
+    "url": "http://h.example/download",
+    "content_disposition": "attachment; filename*=UTF-8''r%C3%A9sum%C3%A9.pdf",
+    "filename": "download"
+  },
+  {
+    "url": "http://h.example/download",
+    "content_disposition": "attachment; filename=\"\"",
+    "filename": "download"
+  },
+  {
+    "url": "http://h.example/files/invoice%20Q3.pdf",
+    "content_disposition": "",
+    "filename": "invoice Q3.pdf"
+  },
+  {
+    "url": "http://h.example/files/",
+    "content_disposition": "",
+    "filename": null
+  },
+  {
+    "url": "http://h.example",
+    "content_disposition": "",
+    "filename": null
+  },
+  {
+    "url": "http://h.example/a/b/c.tar.gz?x=1",
+    "content_disposition": "inline",
+    "filename": "c.tar.gz"
+  },
+  {
+    "url": "http://h.example/a/b/setup.exe#frag",
+    "content_disposition": null,
+    "filename": "setup.exe"
+  }
+]

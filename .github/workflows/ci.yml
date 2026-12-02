@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build, test, SBOM, MCP smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Build and test (JUnit 5, includes Python parity fixtures)
+        run: mvn -B -ntp verify
+
+      - name: MCP stdio smoke test against the packaged jar
+        run: python3 scripts/mcp_smoke.py vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar
+
+      - name: Upload jars and CycloneDX SBOM
+        uses: actions/upload-artifact@v7
+        with:
+          name: vetlnk-mcp-build
+          path: |
+            vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar
+            vetlnk-cli/target/vetlnk-cli-*-all.jar
+            target/bom.json
+          if-no-files-found: error
+
+  parity:
+    name: Regenerate parity fixtures from Python vetlnk v0.5.0
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check out the original Python vetlnk at the pinned tag
+        uses: actions/checkout@v7
+        with:
+          repository: Arrowstorm-Technologies-LLC/vetlnk
+          ref: v0.5.0
+          path: .parity/vetlnk
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Install the pinned Python dependencies
+        run: python -m pip install -r parity/requirements.txt
+
+      - name: Regenerate fixtures and require them to match the committed ones
+        run: |
+          python parity/generate_fixtures.py --vetlnk-src .parity/vetlnk/src \
+            --out vetlnk-core/src/test/resources/parity
+          git diff --exit-code -- vetlnk-core/src/test/resources/parity
+
+  dependency-scan:
+    name: Dependency vulnerability scan (OSV-Scanner)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Scan Maven and Python dependency manifests against OSV.dev
+        uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
+        with:
+          scan-args: |-
+            --recursive
+            ./

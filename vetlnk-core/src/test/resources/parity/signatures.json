@@ -1,0 +1,127 @@
+[
+  {
+    "hex": "4d5a90000300",
+    "label": "Windows PE executable (.exe/.dll/.scr/.com)",
+    "note": "This is a Windows executable \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "7f454c46020101",
+    "label": "Linux ELF executable/library",
+    "note": "This is a native Linux executable \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "255044462d312e34",
+    "label": "PDF document",
+    "note": "PDFs can embed scripts \u2014 treat unexpected ones with caution."
+  },
+  {
+    "hex": "504b0304",
+    "label": "ZIP archive (or Office/JAR/APK container)",
+    "note": "Archives can hide executables inside \u2014 inspect contents before extracting/running."
+  },
+  {
+    "hex": "504b0506",
+    "label": "ZIP archive (empty)",
+    "note": "Empty ZIP container."
+  },
+  {
+    "hex": "526172211a0700",
+    "label": "RAR archive",
+    "note": "Archives can hide executables inside \u2014 inspect contents before extracting/running."
+  },
+  {
+    "hex": "377abcaf271c",
+    "label": "7-Zip archive",
+    "note": "Archives can hide executables inside \u2014 inspect contents before extracting/running."
+  },
+  {
+    "hex": "1f8b08",
+    "label": "GZIP archive",
+    "note": "Compressed archive \u2014 inspect contents before extracting."
+  },
+  {
+    "hex": "d0cf11e0a1b11ae1",
+    "label": "Legacy MS Office / OLE compound file (.doc/.xls/.ppt/.msi)",
+    "note": "Legacy Office documents can carry macros \u2014 treat unexpected ones with caution."
+  },
+  {
+    "hex": "89504e470d0a1a0a",
+    "label": "PNG image",
+    "note": "Image file \u2014 low inherent execution risk."
+  },
+  {
+    "hex": "ffd8ffe0",
+    "label": "JPEG image",
+    "note": "Image file \u2014 low inherent execution risk."
+  },
+  {
+    "hex": "474946383761",
+    "label": "GIF image",
+    "note": "Image file \u2014 low inherent execution risk."
+  },
+  {
+    "hex": "474946383961",
+    "label": "GIF image",
+    "note": "Image file \u2014 low inherent execution risk."
+  },
+  {
+    "hex": "2521505321",
+    "label": "PostScript document",
+    "note": "Document file."
+  },
+  {
+    "hex": "2321",
+    "label": "Script with shebang (shell/interpreter)",
+    "note": "This is an executable script \u2014 running it executes arbitrary commands as you."
+  },
+  {
+    "hex": "cafebabe",
+    "label": "Java class / Mach-O fat binary",
+    "note": "This is executable code \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "feedface",
+    "label": "Mach-O executable (32-bit)",
+    "note": "This is a macOS executable \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "feedfacf",
+    "label": "Mach-O executable (64-bit)",
+    "note": "This is a macOS executable \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "cffaedfe",
+    "label": "Mach-O executable (64-bit, little-endian)",
+    "note": "This is a macOS executable \u2014 running it grants it full access to your system."
+  },
+  {
+    "hex": "4d",
+    "label": null,
+    "note": null
+  },
+  {
+    "hex": "",
+    "label": null,
+    "note": null
+  },
+  {
+    "hex": "00000000",
+    "label": null,
+    "note": null
+  },
+  {
+    "hex": "3c68746d6c3e",
+    "label": null,
+    "note": null
+  },
+  {
+    "hex": "504b03",
+    "label": null,
+    "note": null
+  },
+  {
+    "hex": "25504446",
+    "label": null,
+    "note": null
+  }
+]

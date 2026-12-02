@@ -1,0 +1,24 @@
+# Build output
+target/
+dist/
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+.DS_Store
+
+# Python (parity fixture generator)
+__pycache__/
+*.pyc
+.venv/
+.parity/
+
+# Local reports
+*.log
+report.json
+report.md

@@ -1,0 +1,150 @@
+[
+  {
+    "text": "8.8.8.8",
+    "is_ip": true
+  },
+  {
+    "text": "0.0.0.0",
+    "is_ip": true
+  },
+  {
+    "text": "255.255.255.255",
+    "is_ip": true
+  },
+  {
+    "text": "256.0.0.1",
+    "is_ip": false
+  },
+  {
+    "text": "01.2.3.4",
+    "is_ip": false
+  },
+  {
+    "text": "1.2.3",
+    "is_ip": false
+  },
+  {
+    "text": "1.2.3.4.5",
+    "is_ip": false
+  },
+  {
+    "text": "1.2.3.04",
+    "is_ip": false
+  },
+  {
+    "text": "1..2.3",
+    "is_ip": false
+  },
+  {
+    "text": " 1.2.3.4",
+    "is_ip": false
+  },
+  {
+    "text": "1.2.3.4 ",
+    "is_ip": false
+  },
+  {
+    "text": "::",
+    "is_ip": true
+  },
+  {
+    "text": "::1",
+    "is_ip": true
+  },
+  {
+    "text": "1::",
+    "is_ip": true
+  },
+  {
+    "text": ":1",
+    "is_ip": false
+  },
+  {
+    "text": "1:",
+    "is_ip": false
+  },
+  {
+    "text": "1:2:3:4:5:6:7:8",
+    "is_ip": true
+  },
+  {
+    "text": "1:2:3:4:5:6:7:8:9",
+    "is_ip": false
+  },
+  {
+    "text": "1::2::3",
+    "is_ip": false
+  },
+  {
+    "text": "::ffff:1.2.3.4",
+    "is_ip": true
+  },
+  {
+    "text": "::ffff:1.2.3.400",
+    "is_ip": false
+  },
+  {
+    "text": "fe80::1%eth0",
+    "is_ip": true
+  },
+  {
+    "text": "fe80::1%",
+    "is_ip": false
+  },
+  {
+    "text": "fe80::1%a%b",
+    "is_ip": false
+  },
+  {
+    "text": "12345::",
+    "is_ip": false
+  },
+  {
+    "text": "g::1",
+    "is_ip": false
+  },
+  {
+    "text": "1:2:3:4:5:6:7::",
+    "is_ip": true
+  },
+  {
+    "text": "::2:3:4:5:6:7:8",
+    "is_ip": true
+  },
+  {
+    "text": "1:2:3:4:5:6:1.2.3.4",
+    "is_ip": true
+  },
+  {
+    "text": "1:2:3:4:5:6:7:1.2.3.4",
+    "is_ip": false
+  },
+  {
+    "text": "localhost",
+    "is_ip": false
+  },
+  {
+    "text": "",
+    "is_ip": false
+  },
+  {
+    "text": "1.2.3.4/24",
+    "is_ip": false
+  },
+  {
+    "text": "::1/128",
+    "is_ip": false
+  },
+  {
+    "text": "\u0661.2.3.4",
+    "is_ip": false
+  },
+  {
+    "text": "0000:0000:0000:0000:0000:0000:0000:0001",
+    "is_ip": true
+  },
+  {
+    "text": "00000::1",
+    "is_ip": false
+  }
+]
