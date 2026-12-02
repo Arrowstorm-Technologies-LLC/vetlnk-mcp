@@ -136,9 +136,9 @@ class McpProtocolTest {
     void missingRequiredArgumentIsRejectedBeforeTheHandler() throws Exception {
         initialize();
         send("{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"tools/call\",\"params\":{\"name\":\"vet_link\",\"arguments\":{}}}");
-        JsonNode message = response(4);
-        boolean rejected = message.has("error") || message.get("result").get("isError").asBoolean();
-        assertTrue(rejected, message.toString());
+        JsonNode result = response(4).get("result");
+        assertTrue(result.get("isError").asBoolean(), result.toString());
+        assertTrue(result.get("content").get(0).get("text").asText().contains("required property 'url'"));
         assertTrue(scanned.isEmpty());
     }
 

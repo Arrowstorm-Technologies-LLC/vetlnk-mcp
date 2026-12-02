@@ -53,7 +53,7 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.14.4"
 
       - name: Install the pinned Python dependencies
         run: python -m pip install -r parity/requirements.txt

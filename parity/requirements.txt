@@ -1,5 +1,5 @@
 # Exact versions used to generate the committed parity fixtures from vetlnk v0.5.0
-# (Python 3.14). The CI parity job installs these and regenerates the fixtures.
+# (Python 3.14.4). The CI parity job installs these and regenerates the fixtures.
 anyio==4.16.0
 certifi==2026.11.20
 cffi==2.1.1
