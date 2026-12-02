@@ -19,7 +19,7 @@ import xyz.arrowstorm.vetlnk.core.report.Reports;
 import xyz.arrowstorm.vetlnk.core.scan.VetlnkService;
 
 /** {@code vetlnk-java}: the Java port's command line. */
-@Command(name = "vetlnk-java", mixinStandardHelpOptions = true, version = "vetlnk-java 0.1.0",
+@Command(name = "vetlnk-java", mixinStandardHelpOptions = true, version = "vetlnk-java 0.2.0",
         description = "Vet a suspicious link before you click it — safe, read-only by default.",
         subcommands = {VetlnkCli.Scan.class, CommandLine.HelpCommand.class})
 public final class VetlnkCli implements Runnable {

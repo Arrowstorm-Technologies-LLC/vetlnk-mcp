@@ -18,6 +18,7 @@ import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 import java.util.function.Function;
+import java.util.function.Supplier;
 import xyz.arrowstorm.vetlnk.core.model.ScanResult;
 import xyz.arrowstorm.vetlnk.core.report.Reports;
 import xyz.arrowstorm.vetlnk.core.scan.VetlnkService;
@@ -54,17 +55,28 @@ public final class VetlnkTools {
     private final Function<String, ScanResult> scanner;
     private final PluginRegistry plugins;
     private final Duration scanTimeout;
+    private final Supplier<List<Map<String, Object>>> externalScanners;
     private final ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor();
 
     public VetlnkTools(Function<String, ScanResult> scanner, PluginRegistry plugins, Duration scanTimeout) {
+        this(scanner, plugins, scanTimeout, List::of);
+    }
+
+    /**
+     * @param externalScanners entries listed under {@code external} by {@code list_scanners}
+     *                         (external programs driven by other tools of this server)
+     */
+    public VetlnkTools(Function<String, ScanResult> scanner, PluginRegistry plugins, Duration scanTimeout,
+                       Supplier<List<Map<String, Object>>> externalScanners) {
         this.scanner = scanner;
         this.plugins = plugins;
         this.scanTimeout = scanTimeout;
+        this.externalScanners = externalScanners;
     }
 
-    public static VetlnkTools createDefault(Duration scanTimeout) {
+    public static VetlnkTools createDefault(Duration scanTimeout, Supplier<List<Map<String, Object>>> externalScanners) {
         VetlnkService service = VetlnkService.createDefault();
-        return new VetlnkTools(service::vet, service.plugins(), scanTimeout);
+        return new VetlnkTools(service::vet, service.plugins(), scanTimeout, externalScanners);
     }
 
     public List<SyncToolSpecification> specifications() {
@@ -96,8 +108,9 @@ public final class VetlnkTools {
                 SyncToolSpecification.builder()
                         .tool(Tool.builder(LIST_SCANNERS, EMPTY_SCHEMA)
                                 .title("List scanners")
-                                .description("Lists the built-in checks and any scanner plug-ins loaded through the "
-                                        + "ServiceLoader extension point.")
+                                .description("Lists the built-in link checks, any scanner plug-ins loaded through "
+                                        + "the ServiceLoader extension point, and external scanners driven by this "
+                                        + "server (Gauntlet), with whether each external one is installed.")
                                 .annotations(annotations("List scanners", false))
                                 .build())
                         .callHandler((exchange, request) -> listScanners())
@@ -141,6 +154,7 @@ public final class VetlnkTools {
             loaded.add(check(plugin.id(), plugin.description()));
         }
         payload.put("plugins", loaded);
+        payload.put("external", externalScanners.get());
         try {
             String json = Reports.mapper().writerWithDefaultPrettyPrinter().writeValueAsString(payload);
             return CallToolResult.builder().content(List.of(TextContent.builder(json).build())).isError(false).build();

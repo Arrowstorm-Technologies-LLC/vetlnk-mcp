@@ -5,6 +5,33 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-12-02
+
+### Added
+
+- `vetlnk-gauntlet` module: runs the external
+  [Gauntlet](https://github.com/Arrowstorm-Technologies-LLC/gauntlet) security-scan pipeline
+  (0.2.0 or newer) as a subprocess with an argument list (no shell), a fresh `--out`
+  directory per scan under `<runs dir>/vetlnk-mcp/`, a time limit that stops the whole
+  process tree, and one scan at a time. Reads `findings.json`, takes completeness from the
+  file rather than the exit code, and maps open findings into `HeuristicFinding` and
+  `RiskLevel`.
+- MCP tools `gauntlet_scan` (path, `deep`, `only`, `skip`, `fail_on`, `timeout_seconds`,
+  `max_findings`) and `gauntlet_runs` (past runs, newest first). When Gauntlet is not
+  installed they return a tool error saying so; the link tools are unaffected.
+- `list_scanners` lists Gauntlet under `external`, with whether it is installed.
+- Environment variables `VETLNK_GAUNTLET_BIN`, `VETLNK_GAUNTLET_RUNS_DIR` and
+  `VETLNK_MCP_GAUNTLET_TIMEOUT_SECONDS`.
+- The server stops a running Gauntlet scan (and its containers) when it shuts down.
+- Tests: JUnit tests with stand-in `gauntlet` scripts (no container engine needed),
+  including a stdio protocol test showing a slow scan does not block other requests.
+  `scripts/mcp_smoke.py` now covers both Gauntlet tools and a server with Gauntlet missing;
+  `SMOKE_REAL_GAUNTLET=1` runs it against the real `gauntlet`.
+
+### Changed
+
+- All modules are version 0.2.0.
+
 ## [0.1.0] - 2026-12-02
 
 ### Added
