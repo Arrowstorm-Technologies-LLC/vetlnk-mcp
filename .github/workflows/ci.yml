@@ -28,19 +28,26 @@ jobs:
       - name: MCP stdio smoke test against the packaged jar
         run: python3 scripts/mcp_smoke.py vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar
 
-      - name: Upload jars and CycloneDX SBOM
+      - name: Upload jars
         uses: actions/upload-artifact@v7
         with:
-          name: vetlnk-mcp-build
+          name: vetlnk-mcp-jars
           path: |
             vetlnk-mcp-server/target/vetlnk-mcp-server-*-all.jar
             vetlnk-cli/target/vetlnk-cli-*-all.jar
-            target/bom.json
+          if-no-files-found: error
+
+      - name: Upload CycloneDX SBOM
+        uses: actions/upload-artifact@v7
+        with:
+          name: sbom
+          path: target/bom.json
           if-no-files-found: error
 
   parity:
     name: Regenerate parity fixtures from Python vetlnk v0.5.0
-    runs-on: ubuntu-latest
+    # Python 3.14.4 (the version the fixtures were generated with) has runner builds up to 24.04.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
 
@@ -66,13 +73,22 @@ jobs:
 
   dependency-scan:
     name: Dependency vulnerability scan (OSV-Scanner)
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
-      - name: Scan Maven and Python dependency manifests against OSV.dev
+      - name: Download the SBOM produced by the build
+        uses: actions/download-artifact@v8
+        with:
+          name: sbom
+          path: sbom
+
+      # The SBOM lists the fully resolved Maven runtime dependencies (the modules themselves are
+      # not published, so OSV-Scanner cannot resolve the pom.xml files on its own).
+      - name: Scan the SBOM and the pinned Python test dependencies against OSV.dev
         uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
         with:
           scan-args: |-
-            --recursive
-            ./
+            --lockfile=sbom/bom.json
+            --lockfile=parity/requirements.txt

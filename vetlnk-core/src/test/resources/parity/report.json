@@ -1,0 +1,176 @@
+[
+  {
+    "input": [
+      {
+        "input_url": "https://example.com/",
+        "hops": [
+          {
+            "url": "https://example.com/",
+            "status_code": 200,
+            "headers": {},
+            "elapsed_ms": 12.3,
+            "ip": "203.0.113.5",
+            "asn": null,
+            "asn_org": null,
+            "tls": null,
+            "error": null
+          }
+        ],
+        "final_url": "https://example.com/",
+        "domain_info": {
+          "domain": "example.com",
+          "registered_on": "2000-01-01",
+          "age_days": 9000,
+          "registrar": null,
+          "error": null
+        },
+        "dnsbl_results": [
+          {
+            "list_name": "Spamhaus DBL",
+            "listed": false,
+            "detail": null,
+            "error": null
+          }
+        ],
+        "heuristics": [],
+        "file_info": null,
+        "provider_verdicts": [],
+        "detonation": null,
+        "risk_level": "Clean",
+        "risk_reasons": [
+          "No notable risk signals detected."
+        ],
+        "scan_errors": []
+      }
+    ],
+    "json": "[\n  {\n    \"input_url\": \"https://example.com/\",\n    \"hops\": [\n      {\n        \"url\": \"https://example.com/\",\n        \"status_code\": 200,\n        \"headers\": {},\n        \"elapsed_ms\": 12.3,\n        \"ip\": \"203.0.113.5\",\n        \"asn\": null,\n        \"asn_org\": null,\n        \"tls\": null,\n        \"error\": null\n      }\n    ],\n    \"final_url\": \"https://example.com/\",\n    \"domain_info\": {\n      \"domain\": \"example.com\",\n      \"registered_on\": \"2000-01-01\",\n      \"age_days\": 9000,\n      \"registrar\": null,\n      \"error\": null\n    },\n    \"dnsbl_results\": [\n      {\n        \"list_name\": \"Spamhaus DBL\",\n        \"listed\": false,\n        \"detail\": null,\n        \"error\": null\n      }\n    ],\n    \"heuristics\": [],\n    \"file_info\": null,\n    \"provider_verdicts\": [],\n    \"detonation\": null,\n    \"risk_level\": \"Clean\",\n    \"risk_reasons\": [\n      \"No notable risk signals detected.\"\n    ],\n    \"scan_errors\": []\n  }\n]",
+    "markdown": "# vetlnk report\n\n## https://example.com/\n\n**Risk level:** Clean\n\n**Why:**\n- No notable risk signals detected.\n\n**Redirect chain:**\n\n| # | URL | Status | IP / ASN | ms |\n|---|-----|--------|----------|----|\n| 1 | https://example.com/ | 200 | 203.0.113.5 | 12 |\n\n**Domain age:** 9000 days (registered 2000-01-01)\n"
+  },
+  {
+    "input": [
+      {
+        "input_url": "http://short.example/a",
+        "hops": [
+          {
+            "url": "http://short.example/a",
+            "status_code": 302,
+            "headers": {
+              "location": "https://final.example/b"
+            },
+            "elapsed_ms": 0.0001,
+            "ip": "198.51.100.7",
+            "asn": "AS64500",
+            "asn_org": "EXAMPLE-NET",
+            "tls": null,
+            "error": null
+          },
+          {
+            "url": "https://final.example/b",
+            "status_code": 200,
+            "headers": {},
+            "elapsed_ms": 123456.789,
+            "ip": null,
+            "asn": null,
+            "asn_org": null,
+            "tls": {
+              "issuer": "CN=Test CA",
+              "subject": "CN=host.example",
+              "not_before": "2026-01-01T00:00:00+00:00",
+              "not_after": "2027-01-01T00:00:00+00:00",
+              "age_days": 300,
+              "self_signed": false,
+              "san_mismatch": true,
+              "error": null
+            },
+            "error": null
+          }
+        ],
+        "final_url": "https://final.example/b",
+        "domain_info": null,
+        "dnsbl_results": [],
+        "heuristics": [],
+        "file_info": {
+          "declared_filename": "r\u00e9sum\u00e9.pdf",
+          "declared_content_type": "application/pdf",
+          "content_length": 51200,
+          "true_type": "Windows PE executable (.exe/.dll/.scr/.com)",
+          "true_type_source": "magic-bytes",
+          "type_mismatch": true,
+          "risk_note": "This is a Windows executable.",
+          "hosting_domain": "evil.example"
+        },
+        "provider_verdicts": [
+          {
+            "provider": "VirusTotal",
+            "available": false,
+            "malicious": null,
+            "suspicious": null,
+            "harmless": null,
+            "total_engines": null,
+            "permalink": null,
+            "screenshot_url": null,
+            "note": "No key \u2014 skipped",
+            "error": null
+          }
+        ],
+        "detonation": {
+          "attempted": true,
+          "backend": null,
+          "verdict": null,
+          "details": {
+            "k": [
+              1,
+              2.5,
+              null,
+              true
+            ]
+          },
+          "refused_reason": "Docker not available"
+        },
+        "risk_level": "High Risk",
+        "risk_reasons": [
+          "Declared file \u2014 mismatch",
+          "tab\there \"quoted\" back\\slash"
+        ],
+        "scan_errors": [
+          "no scheme in 'x' \u2014 assuming https://",
+          "\ud83d\ude00 emoji note"
+        ]
+      },
+      {
+        "input_url": "https://down.example/",
+        "hops": [
+          {
+            "url": "https://down.example/",
+            "status_code": null,
+            "headers": {},
+            "elapsed_ms": 2.5,
+            "ip": null,
+            "asn": null,
+            "asn_org": null,
+            "tls": null,
+            "error": "boom"
+          }
+        ],
+        "final_url": "https://down.example/",
+        "domain_info": {
+          "domain": "down.example",
+          "registered_on": null,
+          "age_days": null,
+          "registrar": null,
+          "error": "nope"
+        },
+        "dnsbl_results": [],
+        "heuristics": [],
+        "file_info": null,
+        "provider_verdicts": [],
+        "detonation": null,
+        "risk_level": "Unknown",
+        "risk_reasons": [],
+        "scan_errors": []
+      }
+    ],
+    "json": "[\n  {\n    \"input_url\": \"http://short.example/a\",\n    \"hops\": [\n      {\n        \"url\": \"http://short.example/a\",\n        \"status_code\": 302,\n        \"headers\": {\n          \"location\": \"https://final.example/b\"\n        },\n        \"elapsed_ms\": 0.0001,\n        \"ip\": \"198.51.100.7\",\n        \"asn\": \"AS64500\",\n        \"asn_org\": \"EXAMPLE-NET\",\n        \"tls\": null,\n        \"error\": null\n      },\n      {\n        \"url\": \"https://final.example/b\",\n        \"status_code\": 200,\n        \"headers\": {},\n        \"elapsed_ms\": 123456.789,\n        \"ip\": null,\n        \"asn\": null,\n        \"asn_org\": null,\n        \"tls\": {\n          \"issuer\": \"CN=Test CA\",\n          \"subject\": \"CN=host.example\",\n          \"not_before\": \"2026-01-01T00:00:00+00:00\",\n          \"not_after\": \"2027-01-01T00:00:00+00:00\",\n          \"age_days\": 300,\n          \"self_signed\": false,\n          \"san_mismatch\": true,\n          \"error\": null\n        },\n        \"error\": null\n      }\n    ],\n    \"final_url\": \"https://final.example/b\",\n    \"domain_info\": null,\n    \"dnsbl_results\": [],\n    \"heuristics\": [],\n    \"file_info\": {\n      \"declared_filename\": \"r\\u00e9sum\\u00e9.pdf\",\n      \"declared_content_type\": \"application/pdf\",\n      \"content_length\": 51200,\n      \"true_type\": \"Windows PE executable (.exe/.dll/.scr/.com)\",\n      \"true_type_source\": \"magic-bytes\",\n      \"type_mismatch\": true,\n      \"risk_note\": \"This is a Windows executable.\",\n      \"hosting_domain\": \"evil.example\"\n    },\n    \"provider_verdicts\": [\n      {\n        \"provider\": \"VirusTotal\",\n        \"available\": false,\n        \"malicious\": null,\n        \"suspicious\": null,\n        \"harmless\": null,\n        \"total_engines\": null,\n        \"permalink\": null,\n        \"screenshot_url\": null,\n        \"note\": \"No key \\u2014 skipped\",\n        \"error\": null\n      }\n    ],\n    \"detonation\": {\n      \"attempted\": true,\n      \"backend\": null,\n      \"verdict\": null,\n      \"details\": {\n        \"k\": [\n          1,\n          2.5,\n          null,\n          true\n        ]\n      },\n      \"refused_reason\": \"Docker not available\"\n    },\n    \"risk_level\": \"High Risk\",\n    \"risk_reasons\": [\n      \"Declared file \\u2014 mismatch\",\n      \"tab\\there \\\"quoted\\\" back\\\\slash\"\n    ],\n    \"scan_errors\": [\n      \"no scheme in 'x' \\u2014 assuming https://\",\n      \"\\ud83d\\ude00 emoji note\"\n    ]\n  },\n  {\n    \"input_url\": \"https://down.example/\",\n    \"hops\": [\n      {\n        \"url\": \"https://down.example/\",\n        \"status_code\": null,\n        \"headers\": {},\n        \"elapsed_ms\": 2.5,\n        \"ip\": null,\n        \"asn\": null,\n        \"asn_org\": null,\n        \"tls\": null,\n        \"error\": \"boom\"\n      }\n    ],\n    \"final_url\": \"https://down.example/\",\n    \"domain_info\": {\n      \"domain\": \"down.example\",\n      \"registered_on\": null,\n      \"age_days\": null,\n      \"registrar\": null,\n      \"error\": \"nope\"\n    },\n    \"dnsbl_results\": [],\n    \"heuristics\": [],\n    \"file_info\": null,\n    \"provider_verdicts\": [],\n    \"detonation\": null,\n    \"risk_level\": \"Unknown\",\n    \"risk_reasons\": [],\n    \"scan_errors\": []\n  }\n]",
+    "markdown": "# vetlnk report\n\n## http://short.example/a\n\n**Risk level:** High Risk\n\n**Why:**\n- Declared file \u2014 mismatch\n- tab\there \"quoted\" back\\slash\n\n**Redirect chain:**\n\n| # | URL | Status | IP / ASN | ms |\n|---|-----|--------|----------|----|\n| 1 | http://short.example/a | 302 | 198.51.100.7 (AS64500) | 0 |\n| 2 | https://final.example/b | 200 | - | 123457 |\n\n**File:** r\u00e9sum\u00e9.pdf \u2014 true type: Windows PE executable (.exe/.dll/.scr/.com) **(TYPE MISMATCH)**\n\n**Notes:**\n- no scheme in 'x' \u2014 assuming https://\n- \ud83d\ude00 emoji note\n\n## https://down.example/\n\n**Risk level:** Unknown\n\n**Redirect chain:**\n\n| # | URL | Status | IP / ASN | ms |\n|---|-----|--------|----------|----|\n| 1 | https://down.example/ | boom | - | 2 |\n"
+  }
+]

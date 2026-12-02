@@ -20,5 +20,5 @@ __pycache__/
 
 # Local reports
 *.log
-report.json
-report.md
+/report.json
+/report.md

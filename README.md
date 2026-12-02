@@ -297,7 +297,8 @@ and pull request:
   - Uploads the jars and the CycloneDX SBOM.
 - **parity:** regenerates the fixtures from Python vetlnk v0.5.0 and requires an exact match.
 - **dependency-scan:** [OSV-Scanner](https://google.github.io/osv-scanner/) checks the
-  Maven and Python dependency manifests against OSV.dev.
+  build's CycloneDX SBOM (the resolved Maven runtime dependencies) and the pinned Python
+  parity-test dependencies against OSV.dev.
 
 Pushing a `v*` tag runs [`.github/workflows/release.yml`](.github/workflows/release.yml),
 which:
